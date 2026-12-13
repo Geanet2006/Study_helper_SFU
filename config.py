@@ -1,0 +1,3 @@
+import telebot
+
+TOKEN = '8889928519:AAGEzge9KLSl7SegU1ALCs4pf2ud6ugIF4M'
